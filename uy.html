@@ -1,0 +1,38 @@
+Sort and reverse numbers*
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sort and Reverse Numbers</title>
+</head>
+
+<body>
+
+    <h2>Sort and Reverse Numbers</h2>
+
+    <p id="output"></p>
+
+    <script>
+
+        // Create an array of numbers
+        let numbers = [40, 10, 30, 20, 50];
+
+        // Sort numbers in ascending order
+        numbers.sort(function(a, b) {
+            return a - b;
+        });
+
+        let sorted = "Sorted: " + numbers.join(", ");
+
+        // Reverse the numbers
+        numbers.reverse();
+
+        let reversed = "<br>Reversed: " + numbers.join(", ");
+
+        // Display output
+        document.getElementById("output").innerHTML =
+            sorted + reversed;
+
+    </script>
+
+</body>
+</html>
